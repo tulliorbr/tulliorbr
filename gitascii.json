@@ -1,295 +1,717 @@
 {
   "widgets": [
     {
-      "widgetId": "header",
-      "name": "Header Widget",
-      "position": {
-        "x": 0,
-        "y": 0
-      },
-      "size": {
-        "width": 800,
-        "height": 90
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 1,
-      "instanceId": "widget_1797198302745_0"
-    },
-    {
-      "widgetId": "tech-stack",
-      "name": "Tech-stack Widget",
-      "position": {
-        "x": 0,
-        "y": 511
-      },
-      "size": {
-        "width": 800,
-        "height": 160
-      },
-      "config": {
-        "selectedTechs": [
-          "js",
-          "ts",
-          "react",
-          "nextjs",
-          "nodejs",
-          "tailwind",
-          "postgres",
-          "docker",
-          "git",
-          "py",
-          "cs",
-          "vue",
-          "nuxt",
-          "redux",
-          "pinia",
-          "styledcomponents",
-          "vuetify",
-          "supabase",
-          "firebase",
-          "bun",
-          "github",
-          "gcp",
-          "azure",
-          "vitest",
-          "vscode",
-          "vite",
-          "threejs",
-          "php"
-        ],
-        "theme": "dark",
-        "perLine": 14
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 6,
-      "instanceId": "widget_1797198302745_5"
-    },
-    {
       "instanceId": "widget_668ac23b-a595-4e7a-9198-e243f75659b1",
       "widgetId": "pokemon-card",
-      "name": "Pokemon-card Widget",
       "position": {
-        "x": 480,
-        "y": 648
+        "x": 248,
+        "y": 432
       },
       "size": {
-        "width": 240,
-        "height": 418
+        "width": 304,
+        "height": 328
       },
       "config": {
-        "searchQuery": "Gengar",
+        "searchQuery": "Pikachu",
         "searchCards": [
           {
-            "id": "base3-5",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/base/base3/5/low.png"
+            "id": "basep-1",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/base/basep/1/low.png"
           },
           {
-            "id": "ex12-5",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/ex/ex12/5/low.png"
+            "id": "fut2020-1",
+            "name": "Pikachu on the Ball",
+            "image": "https://assets.tcgdex.net/en/swsh/fut2020/1/low.png"
           },
           {
-            "id": "neo4-6",
-            "name": "Dark Gengar",
-            "image": "https://assets.tcgdex.net/en/neo/neo4/6/low.png"
+            "id": "basep-4",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/base/basep/4/low.png"
           },
           {
-            "id": "ecard3-10",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/ecard/ecard3/10/low.png"
+            "id": "cel25-5",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/swsh/cel25/5/low.png"
           },
           {
-            "id": "lc-11",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/lc/lc/11/low.png"
+            "id": "cel25-6",
+            "name": "Flying Pikachu V",
+            "image": "https://assets.tcgdex.net/en/swsh/cel25/6/low.png"
           },
           {
-            "id": "ecard1-13",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/ecard/ecard1/13/low.png"
+            "id": "cel25-7",
+            "name": "Flying Pikachu VMAX",
+            "image": "https://assets.tcgdex.net/en/swsh/cel25/7/low.png"
           },
           {
-            "id": "gym1-14",
-            "name": "Sabrina's Gengar",
-            "image": "https://assets.tcgdex.net/en/gym/gym1/14/low.png"
+            "id": "ru1-7",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/pl/ru1/7/low.png"
           },
           {
-            "id": "pl4-16",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/pl/pl4/16/low.png"
+            "id": "cel25-8",
+            "name": "Surfing Pikachu V",
+            "image": "https://assets.tcgdex.net/en/swsh/cel25/8/low.png"
           },
           {
-            "id": "pl4-17",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/pl/pl4/17/low.png"
+            "id": "P-A-009",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/tcgp/P-A/009/low.png"
           },
           {
-            "id": "dp7-18",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/dp/dp7/18/low.png"
+            "id": "cel25-9",
+            "name": "Surfing Pikachu VMAX",
+            "image": "https://assets.tcgdex.net/en/swsh/cel25/9/low.png"
           },
           {
-            "id": "base3-20",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/base/base3/20/low.png"
+            "id": "pop6-9",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/pop/pop6/9/low.png"
           },
           {
-            "id": "dp1-27",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/dp/dp1/27/low.png"
+            "id": "det1-10",
+            "name": "Detective Pikachu",
+            "image": "https://assets.tcgdex.net/en/sm/det1/10/low.png"
           },
           {
-            "id": "gym2-29",
-            "name": "Sabrina's Gengar",
-            "image": "https://assets.tcgdex.net/en/gym/gym2/29/low.png"
+            "id": "np-12",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/pop/np/12/low.png"
           },
           {
-            "id": "A2a-033",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/tcgp/A2a/033/low.png"
+            "id": "pop5-12",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/pop/pop5/12/low.png"
           },
           {
-            "id": "xy4-34",
-            "name": "Gengar EX",
-            "image": "https://assets.tcgdex.net/en/xy/xy4/34/low.png"
+            "id": "pop4-13",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/pop/pop4/13/low.png"
           },
           {
-            "id": "g1-35",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/xy/g1/35/low.png"
+            "id": "pop5-13",
+            "name": "Pikachu δ",
+            "image": "https://assets.tcgdex.net/en/pop/pop5/13/low.png"
           },
           {
-            "id": "xy4-35",
-            "name": "M Gengar EX",
-            "image": "https://assets.tcgdex.net/en/xy/xy4/35/low.png"
+            "id": "P-A-015",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/tcgp/P-A/015/low.png"
           },
           {
-            "id": "sm4-38",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/sm/sm4/38/low.png"
+            "id": "pop9-15",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/pop/pop9/15/low.png"
           },
           {
-            "id": "pl2-40",
-            "name": "Gengar GL",
-            "image": "https://assets.tcgdex.net/en/pl/pl2/40/low.png"
+            "id": "pop2-16",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/pop/pop2/16/low.png"
           },
           {
-            "id": "ecard1-48",
-            "name": "Gengar",
-            "image": "https://assets.tcgdex.net/en/ecard/ecard1/48/low.png"
+            "id": "sv04.5-018",
+            "name": "Pikachu",
+            "image": "https://assets.tcgdex.net/en/sv/sv04.5/018/low.png"
           }
         ],
         "imageUrl": "https://assets.tcgdex.net/en/xy/xy4/34/low.webp",
-        "cardRawUrl": "https://assets.tcgdex.net/en/xy/xy4/34/low.png"
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 6
-    },
-    {
-      "instanceId": "widget_cb7791e5-d3dd-4e40-b59e-215740abf2be",
-      "widgetId": "gitfut-card",
-      "name": "Gitfut-card Widget",
-      "position": {
-        "x": 0,
-        "y": 90
-      },
-      "size": {
-        "width": 300,
-        "height": 420
-      },
-      "config": {
-        "transparentBackground": true,
+        "cardRawUrl": "https://assets.tcgdex.net/en/xy/xy4/34/low.png",
         "hideBorder": true,
-        "hideDecorations": true,
-        "showTitle": false,
-        "enableHolo": false
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 7
-    },
-    {
-      "instanceId": "widget_d62cb6ee-d6ce-49d0-bdc3-3086f86fdb29",
-      "widgetId": "premium-ascii-dev-score",
-      "name": "Premium-ascii-dev-score Widget",
-      "position": {
-        "x": 0,
-        "y": 679
-      },
-      "size": {
-        "width": 400,
-        "height": 250
-      },
-      "config": {
-        "lockAspectRatio": true,
-        "transparentBackground": true,
-        "backgroundColor": "transparent",
-        "accentColor": "#3fb950",
-        "secondaryColor": "#39c5cf",
-        "borderColor": "#30363d"
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
       },
       "locked": false,
       "visible": true,
       "zIndex": 6
     },
     {
-      "instanceId": "widget_4a5f319c-28d7-4171-8a3d-104d81eda5c5",
-      "widgetId": "premium-ascii-profile-card",
-      "name": "Premium-ascii-profile-card Widget",
+      "instanceId": "widget_13d61fd4-b00b-42b6-aa35-c1eb37dd3c9b",
+      "widgetId": "godprofile-marquee",
+      "name": "Godprofile-marquee Widget",
       "position": {
-        "x": 280,
-        "y": 63
+        "x": 0,
+        "y": 290
       },
       "size": {
-        "width": 520,
-        "height": 440
+        "width": 800,
+        "height": 104
       },
       "config": {
-        "lockAspectRatio": true,
-        "transparentBackground": true,
-        "backgroundColor": "transparent",
-        "accentColor": "#3fb950",
-        "secondaryColor": "#39c5cf",
-        "borderColor": "#30363d"
+        "accentColor": "#b6a891",
+        "hideBorder": true,
+        "hideDecorations": false,
+        "marqueeLangs": [
+          "react",
+          "ts",
+          "js",
+          "html",
+          "css",
+          "nodejs",
+          "python",
+          "git",
+          "docker",
+          "linux",
+          "cs",
+          "py",
+          "php",
+          "bash",
+          "vue",
+          "nuxt",
+          "nextjs",
+          "tailwind",
+          "vite",
+          "postgres",
+          "supabase",
+          "firebase",
+          "gcp",
+          "azure",
+          "vscode",
+          "vitest",
+          "cypress"
+        ],
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
       },
       "locked": false,
       "visible": true,
       "zIndex": 7
     },
     {
-      "instanceId": "widget_6570d746-e974-4178-b1c6-107583b46127",
-      "widgetId": "asciiprofile-heatmap",
-      "name": "Asciiprofile-heatmap Widget",
+      "instanceId": "widget_feebf7f9-4de7-467a-a743-49bf06c2c80c",
+      "widgetId": "pokemon-card",
+      "name": "Pokemon-card Widget",
       "position": {
-        "x": 10,
-        "y": 1048
+        "x": 0,
+        "y": 432
       },
       "size": {
-        "width": 780,
-        "height": 240
+        "width": 304,
+        "height": 328
       },
       "config": {
-        "accentColor": "#ffa657"
+        "searchQuery": "Dragonite",
+        "searchCards": [
+          {
+            "id": "dp6-2",
+            "name": "Dragonite",
+            "image": "https://assets.tcgdex.net/en/dp/dp6/2/low.png"
+          },
+          {
+            "id": "ex11-3",
+            "name": "Dragonite δ",
+            "image": "https://assets.tcgdex.net/en/ex/ex11/3/low.png"
+          },
+          {
+            "id": "base3-4",
+            "name": "Dragonite",
+            "image": "https://assets.tcgdex.net/en/base/base3/4/low.png"
+          },
+          {
+            "id": "base5-5",
+            "name": "Dark Dragonite",
+            "image": "https://assets.tcgdex.net/en/base/base5/5/low.png"
+          },
+          {
+            "id": "basep-5",
+            "name": "Dragonite",
+            "image": "https://assets.tcgdex.net/en/base/basep/5/low.png"
+          },
+          {
+            "id": "lc-5",
+            "name": "Dark Dragonite",
+            "image": "https://assets.tcgdex.net/en/lc/lc/5/low.png"
+          },
+          {
+            "id": "dv1-5",
+            "name": "Dragonite",
+            "image": "https://assets.tcgdex.net/en/bw/dv1/5/low.png"
+          },
+          {
+            "id": "ecard1-9",
+            "name": "Dragonite",
+            "image": "https://assets.tcgdex.net/en/ecard/ecard1/9/low.png"
+          },
+          {
+            "id": "neo4-14",
+            "name": "Light Dragonite",
+            "image": "https://assets.tcgdex.net/en/neo/neo4/14/low.png"
+          },
+          {
+            "id": "ex7-15",
+            "name": "Dark Dragonite",
+            "image": "https://assets.tcgdex.net/en/ex/ex7/15/low.png"
+          },
+          {
+            "id": "hgss4-18",
+            "name": "Dragonite",
+            "image": "https://assets.tcgdex.net/en/hgss/hgss4/18/low.png"
+          },
+          {
+            "id": "base3-19",
+            "name": "Dragonite",
+            "image": "https://assets.tcgdex.net/en/base/base3/19/low.png"
+          },
+          {
+            "id": "base5-22",
+            "name": "Dark Dragonite",
+            "image": "https://assets.tcgdex.net/en/base/base5/22/low.png"
+          },
+          {
+            "id": "ecard1-43",
+            "name": "Dragonite",
+            "image": "https://assets.tcgdex.net/en/ecard/ecard1/43/low.png"
+          },
+          {
+            "id": "swsh10.5-049",
+            "name": "Dragonite V",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh10.5/049/low.png"
+          },
+          {
+            "id": "swsh10.5-050",
+            "name": "Dragonite VSTAR",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh10.5/050/low.png"
+          },
+          {
+            "id": "xy6-51",
+            "name": "Dragonite",
+            "image": "https://assets.tcgdex.net/en/xy/xy6/51/low.png"
+          },
+          {
+            "id": "xy6-52",
+            "name": "Dragonite",
+            "image": "https://assets.tcgdex.net/en/xy/xy6/52/low.png"
+          },
+          {
+            "id": "A3b-053",
+            "name": "Dragonite ex",
+            "image": "https://assets.tcgdex.net/en/tcgp/A3b/053/low.png"
+          },
+          {
+            "id": "pl3-56",
+            "name": "Dragonite FB",
+            "image": "https://assets.tcgdex.net/en/pl/pl3/56/low.png"
+          }
+        ],
+        "imageUrl": "https://assets.tcgdex.net/en/base/basep/4/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/base/basep/4/low.png",
+        "hideBorder": true,
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_0c212e6b-16bb-4076-8468-2680bcf5ae2c",
+      "widgetId": "pokemon-card",
+      "name": "Pokemon-card Widget",
+      "position": {
+        "x": 496,
+        "y": 432
+      },
+      "size": {
+        "width": 304,
+        "height": 328
+      },
+      "config": {
+        "searchQuery": "Charizard",
+        "searchCards": [
+          {
+            "id": "pl4-1",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/pl/pl4/1/low.png"
+          },
+          {
+            "id": "gym2-2",
+            "name": "Blaine's Charizard",
+            "image": "https://assets.tcgdex.net/en/gym/gym2/2/low.png"
+          },
+          {
+            "id": "dp3-3",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/dp/dp3/3/low.png"
+          },
+          {
+            "id": "lc-3",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/lc/lc/3/low.png"
+          },
+          {
+            "id": "base4-4",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/base/base4/4/low.png"
+          },
+          {
+            "id": "base5-4",
+            "name": "Dark Charizard",
+            "image": "https://assets.tcgdex.net/en/base/base5/4/low.png"
+          },
+          {
+            "id": "base1-4",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/base/base1/4/low.png"
+          },
+          {
+            "id": "ex14-4",
+            "name": "Charizard δ",
+            "image": "https://assets.tcgdex.net/en/ex/ex14/4/low.png"
+          },
+          {
+            "id": "det1-5",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/sm/det1/5/low.png"
+          },
+          {
+            "id": "ex16-6",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/ex/ex16/6/low.png"
+          },
+          {
+            "id": "ecard1-6",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/ecard/ecard1/6/low.png"
+          },
+          {
+            "id": "sv03.5-006",
+            "name": "Charizard ex",
+            "image": "https://assets.tcgdex.net/en/sv/sv03.5/006/low.png"
+          },
+          {
+            "id": "sm115-9",
+            "name": "Charizard GX",
+            "image": "https://assets.tcgdex.net/en/sm/sm115/9/low.png"
+          },
+          {
+            "id": "A2b-010",
+            "name": "Charizard ex",
+            "image": "https://assets.tcgdex.net/en/tcgp/A2b/010/low.png"
+          },
+          {
+            "id": "swsh10.5-010",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh10.5/010/low.png"
+          },
+          {
+            "id": "g1-11",
+            "name": "Charizard EX",
+            "image": "https://assets.tcgdex.net/en/xy/g1/11/low.png"
+          },
+          {
+            "id": "xy2-11",
+            "name": "Charizard EX",
+            "image": "https://assets.tcgdex.net/en/xy/xy2/11/low.png"
+          },
+          {
+            "id": "xy12-11",
+            "name": "Charizard",
+            "image": "https://assets.tcgdex.net/en/xy/xy12/11/low.png"
+          },
+          {
+            "id": "swsh10.5-011",
+            "name": "Radiant Charizard",
+            "image": "https://assets.tcgdex.net/en/swsh/swsh10.5/011/low.png"
+          },
+          {
+            "id": "g1-12",
+            "name": "M Charizard EX",
+            "image": "https://assets.tcgdex.net/en/xy/g1/12/low.png"
+          }
+        ],
+        "imageUrl": "https://assets.tcgdex.net/en/ex/ex16/6/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/ex/ex16/6/low.png",
+        "enableHolo": true,
+        "hideBorder": true,
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
       },
       "locked": false,
       "visible": true,
       "zIndex": 7
+    },
+    {
+      "instanceId": "widget_7e57f1aa-2c7a-4217-a0ca-867704f97726",
+      "widgetId": "divider",
+      "name": "Divider Widget",
+      "position": {
+        "x": 0,
+        "y": 784
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "hideBorder": true,
+        "backgroundColor": "github-auto",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_4b7539cc-7306-4c93-ba85-b9ae0d6893f6_0",
+      "widgetId": "divider",
+      "name": "Divider Widget (Cópia)",
+      "position": {
+        "x": 0,
+        "y": 378
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "hideBorder": true,
+        "backgroundColor": "github-auto",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 8
+    },
+    {
+      "instanceId": "widget_af17f16f-5a79-4c4c-b3e6-1ae069f00f5d_0",
+      "widgetId": "divider",
+      "name": "Divider Widget (Cópia) (Cópia)",
+      "position": {
+        "x": 0,
+        "y": 274
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "hideBorder": true,
+        "backgroundColor": "github-auto",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 9
+    },
+    {
+      "instanceId": "widget_76e43cb5-c9b3-454e-b2fa-1dca4846bb40",
+      "widgetId": "social-media",
+      "name": "Social-media Widget",
+      "position": {
+        "x": 0,
+        "y": 808
+      },
+      "size": {
+        "width": 800,
+        "height": 120
+      },
+      "config": {
+        "selectedSocials": [
+          "github",
+          "linkedin",
+          "website",
+          "steam",
+          "instagram",
+          "spotify"
+        ],
+        "socialUrls": {
+          "github": "https://github.com/tulliorbr",
+          "website": "https://tulliorauber.com",
+          "steam": "https://steamcommunity.com/id/raubercs/",
+          "instagram": "https://www.instagram.com/raubertullio/",
+          "spotify": "https://open.spotify.com/user/fj32r9923b4cs31lms96pcr8l?si=f5d90f8ae8324b7a"
+        },
+        "hideBorder": true,
+        "backgroundColor": "github-auto",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1,
+        "customTitle": "Minhas redes socias, fique a vontade para me conhecer um pouco mais.",
+        "badgeStyle": "for-the-badge",
+        "lockAspectRatio": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 10
+    },
+    {
+      "instanceId": "widget_1e78ff7a-ffec-4d21-a7d4-ac1a2ed548b1",
+      "widgetId": "codeweb-showcase-cards",
+      "name": "Codeweb-showcase-cards Widget",
+      "position": {
+        "x": 12,
+        "y": 982
+      },
+      "size": {
+        "width": 772,
+        "height": 216
+      },
+      "config": {
+        "backgroundColor": "#212830",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1,
+        "titleLine1": "Do clique ao banco de dados, ",
+        "titleLine2": "eu construo o caminho inteiro.",
+        "aboutTag": "Engenheiro de Software",
+        "card1Text": "Acertividade técnica",
+        "card2Text": "Destaque na entrega",
+        "terminalText": "> receptivo a novos contatos"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 10
+    },
+    {
+      "instanceId": "widget_841c9292-c7ba-4d88-8591-5dd09352eb56",
+      "widgetId": "codeweb-retro-grid",
+      "name": "Codeweb-retro-grid Widget",
+      "position": {
+        "x": 36,
+        "y": 28
+      },
+      "size": {
+        "width": 728,
+        "height": 238
+      },
+      "config": {
+        "selectedTechs": [
+          "ts",
+          "js",
+          "css",
+          "html",
+          "cs",
+          "vue",
+          "docker",
+          "php",
+          "py",
+          "nextjs",
+          "bun",
+          "gcp",
+          "azure",
+          "linux",
+          "vscode",
+          "cypress",
+          "firebase",
+          "postgres",
+          "nest",
+          "express",
+          "pinia",
+          "vite"
+        ],
+        "hideBorder": true,
+        "devCardLink": "https://github.com/tulliorbr",
+        "link": "https://github.com/tulliorbr",
+        "displayMode": "both",
+        "technologies": [
+          "ts",
+          "js",
+          "css",
+          "html",
+          "cs",
+          "vue",
+          "docker",
+          "php",
+          "py",
+          "nextjs",
+          "bun",
+          "gcp",
+          "azure",
+          "linux",
+          "vscode",
+          "cypress",
+          "firebase",
+          "postgres",
+          "nest",
+          "express",
+          "pinia",
+          "vite"
+        ],
+        "animationType": "fade-in",
+        "animationPreviewKey": 2
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 11
+    },
+    {
+      "instanceId": "widget_4152d0b2-1ec9-4567-8fe8-f6017b4e511c_0",
+      "widgetId": "divider",
+      "name": "Divider Widget (Cópia)",
+      "position": {
+        "x": 0,
+        "y": 912
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "hideBorder": true,
+        "backgroundColor": "github-auto",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 11
+    },
+    {
+      "instanceId": "widget_9846c959-a558-4e99-b999-56dea8b98738",
+      "widgetId": "contribution-snake",
+      "name": "Contribution-snake Widget",
+      "position": {
+        "x": 0,
+        "y": 1206
+      },
+      "size": {
+        "width": 800,
+        "height": 344
+      },
+      "config": {
+        "hideBorder": true,
+        "backgroundColor": "github-auto",
+        "showTitle": false,
+        "hideDecorations": false,
+        "theme": "dark",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1,
+        "animationDuration": 2000
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 12
+    },
+    {
+      "instanceId": "widget_9d4c1d31-53fe-4c5f-8ff1-a91ca1151ea4_0",
+      "widgetId": "divider",
+      "name": "Divider Widget (Cópia) (Cópia)",
+      "position": {
+        "x": 0,
+        "y": 1214
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "hideBorder": true,
+        "backgroundColor": "github-auto"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 13
     }
   ],
   "globalStyles": {
     "backgroundColor": "#060606",
+    "borderColor": "#252525",
     "textColor": "#e5e5e5",
     "accentColor": "#c5ff4a",
-    "borderColor": "#252525",
     "fontFamily": "'JetBrains Mono', monospace",
     "borderRadius": 0,
-    "padding": 24,
-    "themeMode": "dark",
+    "transparentBackground": true,
     "templateStyle": "native"
   },
   "templateId": "minimal"

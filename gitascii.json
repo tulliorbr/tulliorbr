@@ -117,9 +117,7 @@
         ],
         "imageUrl": "https://assets.tcgdex.net/en/xy/xy4/34/low.webp",
         "cardRawUrl": "https://assets.tcgdex.net/en/xy/xy4/34/low.png",
-        "hideBorder": true,
-        "animationType": "fade-in",
-        "animationPreviewKey": 1
+        "hideBorder": true
       },
       "locked": false,
       "visible": true,
@@ -295,9 +293,7 @@
         ],
         "imageUrl": "https://assets.tcgdex.net/en/base/basep/4/low.webp",
         "cardRawUrl": "https://assets.tcgdex.net/en/base/basep/4/low.png",
-        "hideBorder": true,
-        "animationType": "fade-in",
-        "animationPreviewKey": 1
+        "hideBorder": true
       },
       "locked": false,
       "visible": true,
@@ -422,9 +418,7 @@
         "imageUrl": "https://assets.tcgdex.net/en/ex/ex16/6/low.webp",
         "cardRawUrl": "https://assets.tcgdex.net/en/ex/ex16/6/low.png",
         "enableHolo": true,
-        "hideBorder": true,
-        "animationType": "fade-in",
-        "animationPreviewKey": 1
+        "hideBorder": true
       },
       "locked": false,
       "visible": true,

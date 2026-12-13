@@ -1,0 +1,110 @@
+{
+  "widgets": [
+    {
+      "instanceId": "widget_1e78ff7a-ffec-4d21-a7d4-ac1a2ed548b1",
+      "widgetId": "codeweb-showcase-cards",
+      "name": "Codeweb-showcase-cards Widget",
+      "position": {
+        "x": 12,
+        "y": 70
+      },
+      "size": {
+        "width": 772,
+        "height": 216
+      },
+      "config": {
+        "backgroundColor": "#212830",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1,
+        "titleLine1": "Do clique ao banco de dados, ",
+        "titleLine2": "eu construo o caminho inteiro.",
+        "aboutTag": "Engenheiro de Software",
+        "card1Text": "Acertividade técnica",
+        "card2Text": "Destaque na entrega",
+        "terminalText": "> receptivo a novos contatos"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 10
+    },
+    {
+      "instanceId": "widget_4152d0b2-1ec9-4567-8fe8-f6017b4e511c_0",
+      "widgetId": "divider",
+      "name": "Divider Widget (Cópia)",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "hideBorder": true,
+        "backgroundColor": "github-auto",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 11
+    },
+    {
+      "instanceId": "widget_9846c959-a558-4e99-b999-56dea8b98738",
+      "widgetId": "contribution-snake",
+      "name": "Contribution-snake Widget",
+      "position": {
+        "x": 0,
+        "y": 294
+      },
+      "size": {
+        "width": 800,
+        "height": 344
+      },
+      "config": {
+        "hideBorder": true,
+        "backgroundColor": "github-auto",
+        "showTitle": false,
+        "hideDecorations": false,
+        "theme": "dark",
+        "animationType": "fade-in",
+        "animationPreviewKey": 1,
+        "animationDuration": 2000
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 12
+    },
+    {
+      "instanceId": "widget_9d4c1d31-53fe-4c5f-8ff1-a91ca1151ea4_0",
+      "widgetId": "divider",
+      "name": "Divider Widget (Cópia) (Cópia)",
+      "position": {
+        "x": 0,
+        "y": 302
+      },
+      "size": {
+        "width": 800,
+        "height": 30
+      },
+      "config": {
+        "hideBorder": true,
+        "backgroundColor": "github-auto"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 13
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#060606",
+    "borderColor": "#252525",
+    "textColor": "#e5e5e5",
+    "accentColor": "#c5ff4a",
+    "fontFamily": "'JetBrains Mono', monospace",
+    "borderRadius": 0,
+    "transparentBackground": true,
+    "templateStyle": "native"
+  },
+  "templateId": "minimal"
+}

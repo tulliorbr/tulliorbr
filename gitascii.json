@@ -1,0 +1,296 @@
+{
+  "widgets": [
+    {
+      "widgetId": "header",
+      "name": "Header Widget",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 90
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 1,
+      "instanceId": "widget_1797198302745_0"
+    },
+    {
+      "widgetId": "tech-stack",
+      "name": "Tech-stack Widget",
+      "position": {
+        "x": 0,
+        "y": 511
+      },
+      "size": {
+        "width": 800,
+        "height": 160
+      },
+      "config": {
+        "selectedTechs": [
+          "js",
+          "ts",
+          "react",
+          "nextjs",
+          "nodejs",
+          "tailwind",
+          "postgres",
+          "docker",
+          "git",
+          "py",
+          "cs",
+          "vue",
+          "nuxt",
+          "redux",
+          "pinia",
+          "styledcomponents",
+          "vuetify",
+          "supabase",
+          "firebase",
+          "bun",
+          "github",
+          "gcp",
+          "azure",
+          "vitest",
+          "vscode",
+          "vite",
+          "threejs",
+          "php"
+        ],
+        "theme": "dark",
+        "perLine": 14
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6,
+      "instanceId": "widget_1797198302745_5"
+    },
+    {
+      "instanceId": "widget_668ac23b-a595-4e7a-9198-e243f75659b1",
+      "widgetId": "pokemon-card",
+      "name": "Pokemon-card Widget",
+      "position": {
+        "x": 480,
+        "y": 648
+      },
+      "size": {
+        "width": 240,
+        "height": 418
+      },
+      "config": {
+        "searchQuery": "Gengar",
+        "searchCards": [
+          {
+            "id": "base3-5",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/base/base3/5/low.png"
+          },
+          {
+            "id": "ex12-5",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/ex/ex12/5/low.png"
+          },
+          {
+            "id": "neo4-6",
+            "name": "Dark Gengar",
+            "image": "https://assets.tcgdex.net/en/neo/neo4/6/low.png"
+          },
+          {
+            "id": "ecard3-10",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/ecard/ecard3/10/low.png"
+          },
+          {
+            "id": "lc-11",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/lc/lc/11/low.png"
+          },
+          {
+            "id": "ecard1-13",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/ecard/ecard1/13/low.png"
+          },
+          {
+            "id": "gym1-14",
+            "name": "Sabrina's Gengar",
+            "image": "https://assets.tcgdex.net/en/gym/gym1/14/low.png"
+          },
+          {
+            "id": "pl4-16",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/pl/pl4/16/low.png"
+          },
+          {
+            "id": "pl4-17",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/pl/pl4/17/low.png"
+          },
+          {
+            "id": "dp7-18",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/dp/dp7/18/low.png"
+          },
+          {
+            "id": "base3-20",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/base/base3/20/low.png"
+          },
+          {
+            "id": "dp1-27",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/dp/dp1/27/low.png"
+          },
+          {
+            "id": "gym2-29",
+            "name": "Sabrina's Gengar",
+            "image": "https://assets.tcgdex.net/en/gym/gym2/29/low.png"
+          },
+          {
+            "id": "A2a-033",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/tcgp/A2a/033/low.png"
+          },
+          {
+            "id": "xy4-34",
+            "name": "Gengar EX",
+            "image": "https://assets.tcgdex.net/en/xy/xy4/34/low.png"
+          },
+          {
+            "id": "g1-35",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/xy/g1/35/low.png"
+          },
+          {
+            "id": "xy4-35",
+            "name": "M Gengar EX",
+            "image": "https://assets.tcgdex.net/en/xy/xy4/35/low.png"
+          },
+          {
+            "id": "sm4-38",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/sm/sm4/38/low.png"
+          },
+          {
+            "id": "pl2-40",
+            "name": "Gengar GL",
+            "image": "https://assets.tcgdex.net/en/pl/pl2/40/low.png"
+          },
+          {
+            "id": "ecard1-48",
+            "name": "Gengar",
+            "image": "https://assets.tcgdex.net/en/ecard/ecard1/48/low.png"
+          }
+        ],
+        "imageUrl": "https://assets.tcgdex.net/en/xy/xy4/34/low.webp",
+        "cardRawUrl": "https://assets.tcgdex.net/en/xy/xy4/34/low.png"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_cb7791e5-d3dd-4e40-b59e-215740abf2be",
+      "widgetId": "gitfut-card",
+      "name": "Gitfut-card Widget",
+      "position": {
+        "x": 0,
+        "y": 90
+      },
+      "size": {
+        "width": 300,
+        "height": 420
+      },
+      "config": {
+        "transparentBackground": true,
+        "hideBorder": true,
+        "hideDecorations": true,
+        "showTitle": false,
+        "enableHolo": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_d62cb6ee-d6ce-49d0-bdc3-3086f86fdb29",
+      "widgetId": "premium-ascii-dev-score",
+      "name": "Premium-ascii-dev-score Widget",
+      "position": {
+        "x": 0,
+        "y": 679
+      },
+      "size": {
+        "width": 400,
+        "height": 250
+      },
+      "config": {
+        "lockAspectRatio": true,
+        "transparentBackground": true,
+        "backgroundColor": "transparent",
+        "accentColor": "#3fb950",
+        "secondaryColor": "#39c5cf",
+        "borderColor": "#30363d"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 6
+    },
+    {
+      "instanceId": "widget_4a5f319c-28d7-4171-8a3d-104d81eda5c5",
+      "widgetId": "premium-ascii-profile-card",
+      "name": "Premium-ascii-profile-card Widget",
+      "position": {
+        "x": 280,
+        "y": 63
+      },
+      "size": {
+        "width": 520,
+        "height": 440
+      },
+      "config": {
+        "lockAspectRatio": true,
+        "transparentBackground": true,
+        "backgroundColor": "transparent",
+        "accentColor": "#3fb950",
+        "secondaryColor": "#39c5cf",
+        "borderColor": "#30363d"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    },
+    {
+      "instanceId": "widget_6570d746-e974-4178-b1c6-107583b46127",
+      "widgetId": "asciiprofile-heatmap",
+      "name": "Asciiprofile-heatmap Widget",
+      "position": {
+        "x": 10,
+        "y": 1048
+      },
+      "size": {
+        "width": 780,
+        "height": 240
+      },
+      "config": {
+        "accentColor": "#ffa657"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 7
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#060606",
+    "textColor": "#e5e5e5",
+    "accentColor": "#c5ff4a",
+    "borderColor": "#252525",
+    "fontFamily": "'JetBrains Mono', monospace",
+    "borderRadius": 0,
+    "padding": 24,
+    "themeMode": "dark",
+    "templateStyle": "native"
+  },
+  "templateId": "minimal"
+}

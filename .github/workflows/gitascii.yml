@@ -36,7 +36,10 @@ jobs:
       - name: Replace avatar with custom photo
         run: node main/scripts/swap-photo.mjs main/assets/gitascii-photo.jpg out/profiles/default/dark.svg out/profiles/default/light.svg
 
-      - name: Publish custom photo
+      - name: Restore Pokémon cards if the image host failed
+        run: node main/scripts/restore-cards.mjs main/assets/pokemon out/profiles/default/dark.svg out/profiles/default/light.svg
+
+      - name: Publish custom photo and cards
         working-directory: out
         run: |
           git config user.name "github-actions[bot]"
@@ -45,6 +48,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Photo already up to date."
           else
-            git commit -m "Use custom photo in GitAscii profile [skip ci]"
+            git commit -m "Apply custom photo and Pokémon cards to GitAscii profile [skip ci]"
             git push
           fi
